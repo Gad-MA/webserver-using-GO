@@ -1,6 +1,6 @@
 # Go Web Server
 
-This project is a lightweight web server built with **Go (Golang)** that demonstrates handling HTTP requests, serving static files, and processing form submissions. It is a foundational example of backend web development using Go's standard `net/http` library.
+This project is a lightweight web server built with **Go (Golang)** that demonstrates handling HTTP requests, serving static files, and processing form submissions.
 
 ---
 
